@@ -1,5 +1,18 @@
 [
 {
+  "id": 230,
+  "quote": "The very thing that makes you different is what makes you special.",
+  "author": "Martin Stein",
+  "contributor": "Barry (Pacman)",
+  "department": "Cyber Security",
+  "about": "The qualities that set us apart from others are what make us unique, and those are the things we should embrace.",
+  "tags": [
+    "individuality",
+    "identity"
+  ],
+  "dateStr": "2026-11-30"
+},
+{
   "id": 229,
   "quote": "I don't wanna live a thousand years. If I just live through today, that'll be enough.",
   "author": "Portgas D. Ace",
