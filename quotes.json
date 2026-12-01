@@ -1,5 +1,20 @@
 [
 {
+  "id": 231,
+  "quote": "Sometimes, the best way to win a fight is not to start one. If you are not strong enough, be smart. It's okay to run the other way.",
+  "author": "Joe West",
+  "contributor": "Barry (Pacman)",
+  "department": "Cyber Security",
+  "about": "Winning isn't about defeating someone. Sometimes, it is about having the grit and wisdom to avoid a conflict and knowing it's okay to go the other way.",
+  "tags": [
+    "choice",
+    "wisdom",
+    "courage",
+    "peace"
+  ],
+  "dateStr": "2026-12-01"
+},
+{
   "id": 230,
   "quote": "The very thing that makes you different is what makes you special.",
   "author": "Martin Stein",
