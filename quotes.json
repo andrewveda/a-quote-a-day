@@ -1,5 +1,34 @@
 [
 {
+  "id": 233,
+  "quote": "The goal was never to impress people. The goal was to make the old me say damn.",
+  "author": "Unknown",
+  "contributor": "Kavinila M",
+  "department": "CSE 2",
+  "about": "Growth is not about showing off to others. It is about becoming better than who I was yesterday, and being proud of how far I have come.",
+  "tags": [
+    "growth",
+    "self-improvement",
+    "motivation"
+  ],
+  "dateStr": "2026-12-03"
+},
+{
+  "id": 232,
+  "quote": "Most purpose is more burden than glory.",
+  "author": "Mobius",
+  "contributor": "Narendran",
+  "department": "CSE 2",
+  "about": "Feeling weighed down doesn't mean you're on the wrong path—it usually means you're finally carrying something that actually matters.",
+  "tags": [
+    "purpose",
+    "responsibility",
+    "perseverance",
+    "meaning"
+  ],
+  "dateStr": "2026-12-03"
+},
+{
   "id": 231,
   "quote": "Sometimes, the best way to win a fight is not to start one. If you are not strong enough, be smart. It's okay to run the other way.",
   "author": "Joe West",
