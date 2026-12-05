@@ -1,4 +1,35 @@
 [
+  {
+    "id": 234,
+    "quote": "To all ways there are side-tracks.",
+    "author": "Miyamoto Musashi",
+    "contributor": "Narendran",
+    "department": "CSE 2",
+    "about": "A side track isn't always a mistake. Sometimes, it teaches you something the main road never could.",
+    "tags": [
+      "life",
+      "learning",
+      "growth",
+      "perspective"
+    ],
+    "dateStr": "2026-12-05"
+  },
+  {
+    "id": 235,
+    "quote": "Talent is something you make bloom; instinct is something you polish.",
+    "author": "Oikawa",
+    "contributor": "Kavitha",
+    "department": "CSE-2",
+    "about": "Having natural talent is not enough. We must practise, work hard, and keep improving our abilities. Talent gives us a starting point, but dedication helps us grow.",
+    "tags": [
+      "haikyu",
+      "talent",
+      "hard-work",
+      "dedication",
+      "growth"
+    ],
+    "dateStr": "2026-12-05"
+  },
 {
   "id": 233,
   "quote": "The goal was never to impress people. The goal was to make the old me say damn.",
