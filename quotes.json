@@ -1,5 +1,34 @@
 [
   {
+    "id": 236,
+    "quote": "Be who you are and say what you feel, because those who mind don't matter and those who matter don't mind.",
+    "author": "Bernard M. Baruch",
+    "contributor": "Narendran",
+    "department": "CSE-2",
+    "about": "Never lose yourself trying to become someone everyone else likes.",
+    "tags": [
+      "individuality",
+      "authenticity",
+      "self-acceptance"
+    ],
+    "dateStr": "2026-12-14"
+  },
+  {
+    "id": 237,
+    "quote": "A lesson without pain is meaningless.",
+    "author": "Edward Elric",
+    "contributor": "Kavitha",
+    "department": "CSE-2",
+    "about": "Sometimes, difficult experiences teach us important lessons. We learn from our mistakes and become wiser through those experiences. Even our struggles can help us grow.",
+    "tags": [
+      "learning",
+      "experience",
+      "growth",
+      "perseverance"
+    ],
+    "dateStr": "2026-12-14"
+  },
+  {
     "id": 234,
     "quote": "To all ways there are side-tracks.",
     "author": "Miyamoto Musashi",
